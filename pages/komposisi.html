@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basic Photography - Komposisi</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+<style>
+    body {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(180deg, #00111f, #002b49, #00111f);
+        color: white;
+        overflow-x: hidden;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 60px 20px;
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 50px;
+        align-items: start;
+    }
+
+    /* TITLE */
+    .title-box h3 {
+        font-family: 'Anton', sans-serif;
+        font-size: 25px;
+        margin: 0 0 20px;
+    }
+
+    /* IMAGE CARD */
+    .image-box {
+        background: rgba(255,255,255,0.05);
+        padding: 20px;
+        border-radius: 18px;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 0 20px rgba(0,255,200,0.15);
+        transition: 0.3s ease;
+    }
+
+    .image-box:hover {
+        box-shadow: 0 0 35px rgba(0,255,200,0.45);
+        transform: scale(1.02);
+    }
+
+    .image-box img {
+        width: 100%;
+        border-radius: 12px;
+        display: block;
+    }
+
+    /* INFO PANEL */
+    .info-panel {
+
+        padding: 30px;
+        border-radius: 18px;
+        backdrop-filter: blur(10px);
+
+        /* BUAT TULISAN TENGAH VERTIKAL */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100%;
+    }
+
+    .info-panel h2 {
+        font-family: 'Anton', sans-serif;
+        font-size: 55px;
+        margin: 0 0 20px;
+    }
+
+    .data p {
+        margin: 6px 0;
+        font-size: 18px;
+        font-weight: 400;
+    }
+    .data span {
+        color: #00ffbb;
+        font-weight: 600;
+    }
+
+    .desc-title {
+        margin-top: 25px;
+        font-weight: 700;
+        font-size: 20px;
+    }
+
+    .desc-text {
+        margin-top: 8px;
+        line-height: 1.6;
+        font-size: 16px;
+    }
+
+    @media (max-width: 900px) {
+        .container {
+            grid-template-columns: 1fr;
+        }
+
+        .info-panel {
+            height: auto;
+        }
+
+        .info-panel h2 {
+            font-size: 45px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- 1. GARIS VERTIKAL -->
+<div class="container">
+  <div class="image-box"><img src="../img/horizontal.jpeg"></div>
+  <div class="info-panel">
+    <h2>GARIS VERTIKAL</h2>
+    <div class="data">
+        <p><span>KAMERA:</span> REDMI NOTE 13, XIAOMI</p>
+        <p><span>ISO:</span> 50</p>
+        <p><span>SPEED:</span> 1/250s</p>
+        <p><span>DIAFRAGMA:</span> f/1.7</p>
+        <p><span>TAHUN & WAKTU:</span> 2025-22-10</p>
+    </div>
+    <div class="desc-title">KETERANGAN</div>
+    <div class="desc-text">Garis vertikal memberikan kesan kekuatan, stabilitas, dan ketinggian. Unsur ini membantu mengarahkan pandangan mata dari bawah ke atas.</div>
+  </div>
+</div>
+
+<!-- 2. GARIS HORIZONTAL -->
+<div class="container">
+  <div class="image-box"><img src="../img/vertikal.jpeg"></div>
+  <div class="info-panel">
+    <h2>GARIS HORIZONTAL</h2>
+    <div class="data">
+        <p><span>KAMERA:</span> REDMI NOTE 13, XIAOMI</p>
+        <p><span>ISO:</span> 50</p>
+        <p><span>SPEED:</span> 1/250s</p>
+        <p><span>DIAFRAGMA:</span> f/1.7</p>
+        <p><span>TAHUN & WAKTU:</span> 2025-22-10</p>
+    </div>
+    <div class="desc-title">KETERANGAN</div>
+    <div class="desc-text">Garis horizontal menciptakan kesan tenang, stabil, dan seimbang. Biasanya muncul pada horizon atau garis datar lainnya.</div>
+  </div>
+</div>
+
+<!-- 3. CENTER OF INTEREST (COI) -->
+<div class="container">
+  <div class="image-box"><img src="../img/point of interest.jpeg"></div>
+  <div class="info-panel">
+    <h2>POINT OF INTEREST</h2>
+    <div class="data">
+        <p><span>KAMERA:</span> REDMI NOTE 13, XIAOMI</p>
+        <p><span>ISO:</span> 50</p>
+        <p><span>SPEED:</span> 1/250s</p>
+        <p><span>DIAFRAGMA:</span> f/1.7</p>
+        <p><span>TAHUN & WAKTU:</span> 2025-22-10</p>
+    </div>
+    <div class="desc-title">KETERANGAN</div>
+    <div class="desc-text">Point of Interest adalah bagian foto yang menjadi fokus utama, yaitu elemen yang pertama kali menarik perhatian penonton.</div>
+  </div>
+</div>
+
+<!-- 4. PERSPEKTIF -->
+<div class="container">
+  <div class="image-box"><img src="../img/prespective2.jpeg"></div>
+  <div class="info-panel">
+    <h2>PERSPEKTIF</h2>
+    <div class="data">
+        <p><span>KAMERA:</span> REDMI NOTE 13, XIAOMI</p>
+        <p><span>ISO:</span> 50</p>
+        <p><span>SPEED:</span> 1/250s</p>
+        <p><span>DIAFRAGMA:</span> f/1.7</p>
+        <p><span>TAHUN & WAKTU:</span> 2025-22-10</p>
+    </div>
+    <div class="desc-title">KETERANGAN</div>
+    <div class="desc-text">Perspektif menampilkan kedalaman dan ruang dalam foto, membuat objek dekat tampak lebih besar dan objek jauh tampak mengecil sehingga menciptakan kesan tiga dimensi.</div>
+  </div>
+</div>
+
+<div class="container">
+
+    <div class="left-section">
+
+
+        <div class="image-box">
+            <img src="../img/arah pandang.jpeg" alt="Rim Light Photo">
+        </div>
+    </div>
+
+    <!-- INFO PANEL DI TENGAH -->
+    <div class="info-panel">
+        <h2>ARAH PANDANG</h2>
+
+        <div class="data">
+            <p><span>KAMERA:</span> REDMI NOTE 13, XIAOMI</p>
+            <p><span>ISO:</span> 50</p>
+            <p><span>SPEED:</span> 1/275s</p>
+            <p><span>DIAFRAGMA:</span> f/1.7</p>
+            <p><span>TAHUN & WAKTU:</span> 2025-26-11</p>
+        </div>
+
+        <div class="desc-title">KETERANGAN</div>
+        <div class="desc-text">
+           orientasi arah subjek melihat atau bergerak dalam foto. Penempatan ruang kosong (negative space) di depan arah pandang membantu foto terasa seimbang dan memberi ruang visual bagi subjek.
+        </div>
+    </div>
+
+</div>
+
+
+</div>
+
+<div class="container">
+   <div class="info-panel">
+    <h2>DOKUMENTASI</h2>
+  <div class="image-box"><img src="../img/dok4.jpeg"></div>
+</body>
+</html>
